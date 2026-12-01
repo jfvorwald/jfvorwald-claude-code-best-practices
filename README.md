@@ -583,6 +583,14 @@ that reviewed release. Promote that artifact, not a rebuild of the checkout.
 
 ---
 
+## Tools ledger
+
+[tools-ledger.md](tools-ledger.md) records every plugin, skill, MCP server and
+hook I run, trial, or reject, with the reason it was picked and the evidence at
+review. Rejected tools stay listed so they aren't evaluated twice.
+
+---
+
 ## Lessons
 
 Longer write-ups from specific sessions. These are case studies, not rules.

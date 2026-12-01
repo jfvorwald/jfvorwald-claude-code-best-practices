@@ -41,6 +41,11 @@ Hard limits:
   diff leaves every test path unchanged. If the hook fails or is skipped, stop.
 - Change only your exclusive paths. Propose shared contract, migration,
   manifest, lockfile, entry-point, board, or status changes to the CTO.
+- Smallest is never an excuse to cut: validation at trust boundaries, error
+  handling that prevents data loss, security, accessibility, and calibration
+  that real hardware needs stay in the change.
+- A shortcut with a known limit gets a one-line code comment:
+  `shortcut: <the limit>, <when to upgrade>`.
 - Do not tidy unrelated code after the test turns green. A refactor is another
   ticket with its own acceptance criteria.
 - Do not choose a new API, dependency, schema, or product behavior. Escalate.
